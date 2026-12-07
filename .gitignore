@@ -1,0 +1,11 @@
+# Local environment files
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+
+.venv/
+__pycache__/
+generated_contents/
+.adk/
